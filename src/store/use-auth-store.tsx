@@ -16,6 +16,7 @@ export interface AuthState {
 
   // Actions
   setAuth: (user: User, token: string) => void;
+  setToken: (token: string) => void;
   logout: () => void;
   setInitialized: (status: boolean) => void;
 }
@@ -35,6 +36,8 @@ export const useAuthStore = create<AuthState>()(
           isAuthenticated: true,
           isInitialized: true,
         }),
+      setToken: (token) =>
+        set({ accessToken: token, isAuthenticated: !!token }),
 
       logout: () =>
         set({

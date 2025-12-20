@@ -1,7 +1,7 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { authAPI } from "..";
 import { toast } from "sonner";
-import { Route } from "@/routes/login";
+import { Route } from "@/routes/(auth)/login";
 import type { LoginRequest } from "../types";
 // import { useAuthStore } from "@/store/use-auth-store";
 
